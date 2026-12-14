@@ -1,0 +1,58 @@
+# Install in your system
+# brew install ffmpeg
+
+opencv-python
+opencv-contrib-python
+numpy
+matplotlib
+ffmpeg-python
+ffmpeg
+ipykernel
+
+torch
+torchvision
+scikit-learn
+pandas
+scipy
+
+# # Core scientific stack
+# numpy
+# pandas
+# scipy
+# scikit-learn
+# matplotlib
+# seaborn
+# networkx
+# tqdm
+
+# # Computer vision / media helpers
+# opencv-python-headless
+# imutils
+# filterpy
+# ffprobe-python
+
+# # ML / deep learning
+# tensorflow
+# keras
+# spektral
+
+# # PyTorch Geometric for torch 2.8.0 + CUDA 12.8
+# --find-links https://data.pyg.org/whl/torch-2.8.0+cu128.html
+# torch-geometric
+# pyg-lib
+# torch-scatter
+# torch-sparse
+# torch-cluster
+# torch-spline-conv
+
+# # Jupyter packages
+# jupyter
+# jupyterlab
+# notebook
+# ipywidgets
+# ipykernel
+
+# # Build-time Python package for dlib.
+# # System packages still needed in the Dockerfile: cmake, build-essential, python3.10-dev
+# dlib
+
